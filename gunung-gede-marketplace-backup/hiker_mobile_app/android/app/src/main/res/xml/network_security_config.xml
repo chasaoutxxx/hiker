@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Produksi: semua koneksi harus HTTPS.
+         Build debug memakai manifest overlay (src/debug/AndroidManifest.xml)
+         yang mengaktifkan cleartext hanya untuk development (emulator/LAN). -->
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>
