@@ -85,6 +85,15 @@ jobs:
           cache: true
       - name: Get dependencies
         run: flutter pub get
+      - name: Tune Gradle memory for CI
+        run: |
+          # gradle.properties di repo disetel untuk PC RAM kecil (heap 1GB,
+          # Kotlin in-process) — di CI Linux runner RAM cukup, naikkan biar
+          # kompilasi Kotlin tidak OOM (InvocationTargetException).
+          sed -i 's|^org.gradle.jvmargs=.*|org.gradle.jvmargs=-Xmx3g -XX:MaxMetaspaceSize=1g -XX:ReservedCodeCacheSize=256m -XX:+UseG1GC|' android/gradle.properties
+          sed -i 's|^kotlin.daemon.jvmargs=.*|kotlin.daemon.jvmargs=-Xmx2g -Xms512m|' android/gradle.properties
+          sed -i 's|^org.gradle.workers.max=.*|org.gradle.workers.max=4|' android/gradle.properties
+          grep -E 'jvmargs|workers.max' android/gradle.properties
       - name: Build debug APK
         run: flutter build apk --debug
       - name: Upload APK artifact
@@ -119,6 +128,15 @@ jobs:
           cache: true
       - name: Get dependencies
         run: flutter pub get
+      - name: Tune Gradle memory for CI
+        run: |
+          # gradle.properties di repo disetel untuk PC RAM kecil (heap 1GB,
+          # Kotlin in-process) — di CI Linux runner RAM cukup, naikkan biar
+          # kompilasi Kotlin tidak OOM (InvocationTargetException).
+          sed -i 's|^org.gradle.jvmargs=.*|org.gradle.jvmargs=-Xmx3g -XX:MaxMetaspaceSize=1g -XX:ReservedCodeCacheSize=256m -XX:+UseG1GC|' android/gradle.properties
+          sed -i 's|^kotlin.daemon.jvmargs=.*|kotlin.daemon.jvmargs=-Xmx2g -Xms512m|' android/gradle.properties
+          sed -i 's|^org.gradle.workers.max=.*|org.gradle.workers.max=4|' android/gradle.properties
+          grep -E 'jvmargs|workers.max' android/gradle.properties
       - name: Build release APK
         run: flutter build apk --release
       - name: Upload release APK artifact
