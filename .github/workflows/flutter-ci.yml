@@ -39,9 +39,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        app:
-          - gunung-gede-marketplace-backup/hiker_mobile_app
-          - gunung-gede-marketplace-backup/basecamp_mobile_app
+        include:
+          - app: gunung-gede-marketplace-backup/hiker_mobile_app
+            short: hiker
+          - app: gunung-gede-marketplace-backup/basecamp_mobile_app
+            short: basecamp
     defaults:
       run:
         working-directory: ${{ matrix.app }}
@@ -66,9 +68,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        app:
-          - gunung-gede-marketplace-backup/hiker_mobile_app
-          - gunung-gede-marketplace-backup/basecamp_mobile_app
+        include:
+          - app: gunung-gede-marketplace-backup/hiker_mobile_app
+            short: hiker
+          - app: gunung-gede-marketplace-backup/basecamp_mobile_app
+            short: basecamp
     defaults:
       run:
         working-directory: ${{ matrix.app }}
@@ -99,7 +103,7 @@ jobs:
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ matrix.app }}-debug-apk
+          name: debug-apk-${{ matrix.short }}
           path: ${{ matrix.app }}/build/app/outputs/flutter-apk/app-debug.apk
           if-no-files-found: error
           retention-days: 14
@@ -143,7 +147,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: hiker-release-apk
-          path: hiker_mobile_app/build/app/outputs/flutter-apk/app-release.apk
+          path: gunung-gede-marketplace-backup/hiker_mobile_app/build/app/outputs/flutter-apk/app-release.apk
           if-no-files-found: error
           retention-days: 14
 
