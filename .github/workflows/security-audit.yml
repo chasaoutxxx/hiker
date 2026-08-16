@@ -29,7 +29,7 @@ jobs:
         run: |
           curl -sSfL https://github.com/gitleaks/gitleaks/releases/download/v8.18.4/gitleaks_8.18.4_linux_x64.tar.gz | tar -xz gitleaks
       - name: Scan secrets
-        run: ./gitleaks detect --source . --no-banner --exit-code 1
+        run: ./gitleaks detect --source . --no-banner --exit-code 1 --config .gitleaks.toml
 
   deps:
     name: Dependency vulnerabilities (OSV)
@@ -37,7 +37,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - uses: google/osv-scanner/action@v1
+      - uses: google/osv-scanner/actions/scanner@v1
         with:
           scan-args: |-
             --recursive

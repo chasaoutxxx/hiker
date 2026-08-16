@@ -1,0 +1,13 @@
+title = "gitleaks allowlist untuk hiker/basecamp"
+
+# Firebase Android API keys (format AIza...) adalah PUBLIC identifier yang
+# ter-embed di setiap APK & google-services.json — bukan secret, tidak bisa
+# di-rotate tanpa merusak app. Ini false positive yang memang by design.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Firebase project API keys (public, embedded di mobile app)"
+regexes = [
+  '''AIza[0-9A-Za-z_-]{35}''',
+]
