@@ -15,7 +15,11 @@
       "oauth_client": [
         {
           "client_id": "892022027860-0a09cndms5hureha2utihtu7mq6uhlo7.apps.googleusercontent.com",
-          "client_type": 1
+          "client_type": 1,
+          "android_info": {
+            "package_name": "cafeania.hiker.com",
+            "certificate_hash": "35e734581b57721ed57dd5b15f33d9a91a46866d"
+          }
         },
         {
           "client_id": "892022027860-sshkkd8mpdmgb8b92vd1vifthkur50h1.apps.googleusercontent.com",
