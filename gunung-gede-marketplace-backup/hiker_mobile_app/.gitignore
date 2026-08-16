@@ -60,3 +60,8 @@ login_response.html
 post_login.html
 post_login2.html
 android/build/
+
+# Keystore & signing credentials (JANGAN commit)
+android/key.properties
+*.jks
+*.keystore
