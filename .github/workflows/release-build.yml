@@ -47,7 +47,7 @@ jobs:
           storePassword=$STORE_PASSWORD
           keyPassword=$KEY_PASSWORD
           keyAlias=$KEY_ALIAS
-          storeFile=keystore.jks
+          storeFile=../keystore.jks
           EOF
           ls -la android/keystore.jks
       - name: Build release APK
