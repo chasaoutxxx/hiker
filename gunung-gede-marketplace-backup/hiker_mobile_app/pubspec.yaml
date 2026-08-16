@@ -54,7 +54,7 @@ dependencies:
   flutter_map_tile_caching: ^9.0.1
   path: ^1.9.0
   qr_flutter: ^4.1.0
-  google_sign_in: ^6.2.2
+  google_sign_in: ^7.2.0
   phosphor_flutter: ^2.1.0
   flutter_animate: ^4.5.2
   flutter_riverpod: ^2.6.1
