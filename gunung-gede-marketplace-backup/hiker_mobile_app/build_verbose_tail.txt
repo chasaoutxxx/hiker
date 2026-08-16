@@ -1,0 +1,300 @@
+﻿[        ] Caching disabled for task ':shared_preferences_android:extractDebugAnnotations' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':shared_preferences_android:extractDebugAnnotations' as it is up-to-date.
+[        ] Resolve mutations for :shared_preferences_android:extractDeepLinksForAarDebug (Thread[#551,Execution worker Thread 2,5,main]) started.
+[        ] :shared_preferences_android:extractDeepLinksForAarDebug (Thread[#551,Execution worker Thread 2,5,main]) started.
+[        ] > Task :shared_preferences_android:extractDeepLinksForAarDebug UP-TO-DATE
+[        ] Caching disabled for task ':shared_preferences_android:extractDeepLinksForAarDebug' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':shared_preferences_android:extractDeepLinksForAarDebug' as it is up-to-date.
+[        ] Resolve mutations for :shared_preferences_android:mergeDebugGeneratedProguardFiles (Thread[#551,Execution worker Thread 2,5,main]) started.
+[        ] :shared_preferences_android:mergeDebugGeneratedProguardFiles (Thread[#551,Execution worker Thread 2,5,main]) started.
+[        ] > Task :shared_preferences_android:mergeDebugGeneratedProguardFiles UP-TO-DATE
+[        ] Caching disabled for task ':shared_preferences_android:mergeDebugGeneratedProguardFiles' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':shared_preferences_android:mergeDebugGeneratedProguardFiles' as it is up-to-date.
+[        ] Resolve mutations for :shared_preferences_android:mergeDebugConsumerProguardFiles (Thread[#551,Execution worker Thread 2,5,main]) started.
+[        ] :shared_preferences_android:mergeDebugConsumerProguardFiles (Thread[#551,Execution worker Thread 2,5,main]) started.
+[        ] > Task :shared_preferences_android:mergeDebugConsumerProguardFiles UP-TO-DATE
+[        ] Caching disabled for task ':shared_preferences_android:mergeDebugConsumerProguardFiles' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':shared_preferences_android:mergeDebugConsumerProguardFiles' as it is up-to-date.
+[        ] Resolve mutations for :shared_preferences_android:prepareDebugArtProfile (Thread[#551,Execution worker Thread 2,5,main]) started.
+[        ] :shared_preferences_android:prepareDebugArtProfile (Thread[#551,Execution worker Thread 2,5,main]) started.
+[        ] > Task :shared_preferences_android:prepareDebugArtProfile UP-TO-DATE
+[        ] Caching disabled for task ':shared_preferences_android:prepareDebugArtProfile' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':shared_preferences_android:prepareDebugArtProfile' as it is up-to-date.
+[        ] Resolve mutations for :shared_preferences_android:prepareLintJarForPublish (Thread[#551,Execution worker Thread 2,5,main]) started.
+[        ] :shared_preferences_android:prepareLintJarForPublish (Thread[#551,Execution worker Thread 2,5,main]) started.
+[        ] > Task :shared_preferences_android:prepareLintJarForPublish UP-TO-DATE
+[        ] Caching disabled for task ':shared_preferences_android:prepareLintJarForPublish' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':shared_preferences_android:prepareLintJarForPublish' as it is up-to-date.
+[        ] Resolve mutations for :shared_preferences_android:mergeDebugJavaResource (Thread[#551,Execution worker Thread 2,5,main]) started.
+[        ] :shared_preferences_android:mergeDebugJavaResource (Thread[#551,Execution worker Thread 2,5,main]) started.
+[        ] > Task :shared_preferences_android:mergeDebugJavaResource UP-TO-DATE
+[        ] Caching disabled for task ':shared_preferences_android:mergeDebugJavaResource' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':shared_preferences_android:mergeDebugJavaResource' as it is up-to-date.
+[        ] Resolve mutations for :shared_preferences_android:syncDebugLibJars (Thread[#551,Execution worker Thread 2,5,main]) started.
+[        ] :shared_preferences_android:syncDebugLibJars (Thread[#551,Execution worker Thread 2,5,main]) started.
+[        ] > Task :shared_preferences_android:syncDebugLibJars UP-TO-DATE
+[        ] Caching disabled for task ':shared_preferences_android:syncDebugLibJars' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':shared_preferences_android:syncDebugLibJars' as it is up-to-date.
+[        ] Resolve mutations for :shared_preferences_android:bundleDebugAar (Thread[#551,Execution worker Thread 2,5,main]) started.
+[        ] :shared_preferences_android:bundleDebugAar (Thread[#551,Execution worker Thread 2,5,main]) started.
+[        ] > Task :shared_preferences_android:bundleDebugAar UP-TO-DATE
+[        ] Caching disabled for task ':shared_preferences_android:bundleDebugAar' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':shared_preferences_android:bundleDebugAar' as it is up-to-date.
+[        ] Resolve mutations for :shared_preferences_android:assembleDebug (Thread[#551,Execution worker Thread 2,5,main]) started.
+[        ] :shared_preferences_android:assembleDebug (Thread[#551,Execution worker Thread 2,5,main]) started.
+[        ] > Task :shared_preferences_android:assembleDebug UP-TO-DATE
+[        ] Skipping task ':shared_preferences_android:assembleDebug' as it has no actions.
+[        ] Resolve mutations for :sqflite_android:stripDebugDebugSymbols (Thread[#552,Execution worker Thread 3,5,main]) started.
+[        ] :sqflite_android:stripDebugDebugSymbols (Thread[#552,Execution worker Thread 3,5,main]) started.
+[        ] > Task :sqflite_android:stripDebugDebugSymbols NO-SOURCE
+[        ] Skipping task ':sqflite_android:stripDebugDebugSymbols' as it has no source files and no previous output files.
+[        ] Resolve mutations for :sqflite_android:copyDebugJniLibsProjectAndLocalJars (Thread[#552,Execution worker Thread 3,5,main]) started.
+[        ] :sqflite_android:copyDebugJniLibsProjectAndLocalJars (Thread[#552,Execution worker Thread 3,5,main]) started.
+[        ] > Task :sqflite_android:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+[        ] Caching disabled for task ':sqflite_android:copyDebugJniLibsProjectAndLocalJars' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':sqflite_android:copyDebugJniLibsProjectAndLocalJars' as it is up-to-date.
+[        ] Resolve mutations for :sqflite_android:extractDebugAnnotations (Thread[#552,Execution worker Thread 3,5,main]) started.
+[        ] :sqflite_android:extractDebugAnnotations (Thread[#552,Execution worker Thread 3,5,main]) started.
+[        ] > Task :sqflite_android:extractDebugAnnotations UP-TO-DATE
+[        ] Caching disabled for task ':sqflite_android:extractDebugAnnotations' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':sqflite_android:extractDebugAnnotations' as it is up-to-date.
+[        ] Resolve mutations for :sqflite_android:extractDeepLinksForAarDebug (Thread[#552,Execution worker Thread 3,5,main]) started.
+[        ] :sqflite_android:extractDeepLinksForAarDebug (Thread[#549,included builds,5,main]) started.
+[        ] > Task :sqflite_android:extractDeepLinksForAarDebug UP-TO-DATE
+[        ] Caching disabled for task ':sqflite_android:extractDeepLinksForAarDebug' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':sqflite_android:extractDeepLinksForAarDebug' as it is up-to-date.
+[        ] Resolve mutations for :sqflite_android:mergeDebugGeneratedProguardFiles (Thread[#549,included builds,5,main]) started.
+[        ] :sqflite_android:mergeDebugGeneratedProguardFiles (Thread[#549,included builds,5,main]) started.
+[        ] > Task :sqflite_android:mergeDebugGeneratedProguardFiles UP-TO-DATE
+[        ] Caching disabled for task ':sqflite_android:mergeDebugGeneratedProguardFiles' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':sqflite_android:mergeDebugGeneratedProguardFiles' as it is up-to-date.
+[        ] Resolve mutations for :sqflite_android:mergeDebugConsumerProguardFiles (Thread[#549,included builds,5,main]) started.
+[        ] :sqflite_android:mergeDebugConsumerProguardFiles (Thread[#549,included builds,5,main]) started.
+[        ] > Task :sqflite_android:mergeDebugConsumerProguardFiles UP-TO-DATE
+[        ] Caching disabled for task ':sqflite_android:mergeDebugConsumerProguardFiles' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':sqflite_android:mergeDebugConsumerProguardFiles' as it is up-to-date.
+[        ] Resolve mutations for :sqflite_android:prepareDebugArtProfile (Thread[#549,included builds,5,main]) started.
+[        ] :sqflite_android:prepareDebugArtProfile (Thread[#558,Execution worker Thread 9,5,main]) started.
+[        ] > Task :sqflite_android:prepareDebugArtProfile UP-TO-DATE
+[        ] Caching disabled for task ':sqflite_android:prepareDebugArtProfile' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':sqflite_android:prepareDebugArtProfile' as it is up-to-date.
+[        ] Resolve mutations for :sqflite_android:prepareLintJarForPublish (Thread[#558,Execution worker Thread 9,5,main]) started.
+[        ] :sqflite_android:prepareLintJarForPublish (Thread[#558,Execution worker Thread 9,5,main]) started.
+[        ] > Task :sqflite_android:prepareLintJarForPublish UP-TO-DATE
+[        ] Caching disabled for task ':sqflite_android:prepareLintJarForPublish' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':sqflite_android:prepareLintJarForPublish' as it is up-to-date.
+[        ] Resolve mutations for :sqflite_android:mergeDebugJavaResource (Thread[#558,Execution worker Thread 9,5,main]) started.
+[        ] :sqflite_android:mergeDebugJavaResource (Thread[#553,Execution worker Thread 4,5,main]) started.
+[        ] > Task :sqflite_android:mergeDebugJavaResource UP-TO-DATE
+[        ] Caching disabled for task ':sqflite_android:mergeDebugJavaResource' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':sqflite_android:mergeDebugJavaResource' as it is up-to-date.
+[        ] Resolve mutations for :sqflite_android:syncDebugLibJars (Thread[#553,Execution worker Thread 4,5,main]) started.
+[        ] :sqflite_android:syncDebugLibJars (Thread[#553,Execution worker Thread 4,5,main]) started.
+[        ] > Task :sqflite_android:syncDebugLibJars UP-TO-DATE
+[        ] Caching disabled for task ':sqflite_android:syncDebugLibJars' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':sqflite_android:syncDebugLibJars' as it is up-to-date.
+[        ] Resolve mutations for :sqflite_android:bundleDebugAar (Thread[#553,Execution worker Thread 4,5,main]) started.
+[        ] :sqflite_android:bundleDebugAar (Thread[#553,Execution worker Thread 4,5,main]) started.
+[        ] > Task :sqflite_android:bundleDebugAar UP-TO-DATE
+[        ] Caching disabled for task ':sqflite_android:bundleDebugAar' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':sqflite_android:bundleDebugAar' as it is up-to-date.
+[        ] Resolve mutations for :sqflite_android:assembleDebug (Thread[#553,Execution worker Thread 4,5,main]) started.
+[        ] :sqflite_android:assembleDebug (Thread[#553,Execution worker Thread 4,5,main]) started.
+[        ] > Task :sqflite_android:assembleDebug UP-TO-DATE
+[        ] Skipping task ':sqflite_android:assembleDebug' as it has no actions.
+[        ] Resolve mutations for :url_launcher_android:stripDebugDebugSymbols (Thread[#557,Execution worker Thread 8,5,main]) started.
+[        ] :url_launcher_android:stripDebugDebugSymbols (Thread[#557,Execution worker Thread 8,5,main]) started.
+[        ] > Task :url_launcher_android:stripDebugDebugSymbols NO-SOURCE
+[        ] Skipping task ':url_launcher_android:stripDebugDebugSymbols' as it has no source files and no previous output files.
+[        ] Resolve mutations for :url_launcher_android:copyDebugJniLibsProjectAndLocalJars (Thread[#557,Execution worker Thread 8,5,main]) started.
+[        ] :url_launcher_android:copyDebugJniLibsProjectAndLocalJars (Thread[#555,Execution worker Thread 6,5,main]) started.
+[        ] > Task :url_launcher_android:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+[        ] Caching disabled for task ':url_launcher_android:copyDebugJniLibsProjectAndLocalJars' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':url_launcher_android:copyDebugJniLibsProjectAndLocalJars' as it is up-to-date.
+[        ] Resolve mutations for :url_launcher_android:extractDebugAnnotations (Thread[#555,Execution worker Thread 6,5,main]) started.
+[        ] :url_launcher_android:extractDebugAnnotations (Thread[#555,Execution worker Thread 6,5,main]) started.
+[  +70 ms] > Task :url_launcher_android:extractDebugAnnotations UP-TO-DATE
+[        ] Caching disabled for task ':url_launcher_android:extractDebugAnnotations' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':url_launcher_android:extractDebugAnnotations' as it is up-to-date.
+[        ] Resolve mutations for :url_launcher_android:extractDeepLinksForAarDebug (Thread[#555,Execution worker Thread 6,5,main]) started.
+[        ] :url_launcher_android:extractDeepLinksForAarDebug (Thread[#555,Execution worker Thread 6,5,main]) started.
+[        ] > Task :url_launcher_android:extractDeepLinksForAarDebug UP-TO-DATE
+[        ] Caching disabled for task ':url_launcher_android:extractDeepLinksForAarDebug' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':url_launcher_android:extractDeepLinksForAarDebug' as it is up-to-date.
+[        ] Resolve mutations for :url_launcher_android:mergeDebugGeneratedProguardFiles (Thread[#555,Execution worker Thread 6,5,main]) started.
+[        ] :url_launcher_android:mergeDebugGeneratedProguardFiles (Thread[#555,Execution worker Thread 6,5,main]) started.
+[        ] > Task :url_launcher_android:mergeDebugGeneratedProguardFiles UP-TO-DATE
+[        ] Caching disabled for task ':url_launcher_android:mergeDebugGeneratedProguardFiles' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':url_launcher_android:mergeDebugGeneratedProguardFiles' as it is up-to-date.
+[        ] Resolve mutations for :url_launcher_android:mergeDebugConsumerProguardFiles (Thread[#555,Execution worker Thread 6,5,main]) started.
+[        ] :url_launcher_android:mergeDebugConsumerProguardFiles (Thread[#549,included builds,5,main]) started.
+[        ] > Task :url_launcher_android:mergeDebugConsumerProguardFiles UP-TO-DATE
+[        ] Caching disabled for task ':url_launcher_android:mergeDebugConsumerProguardFiles' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':url_launcher_android:mergeDebugConsumerProguardFiles' as it is up-to-date.
+[        ] Resolve mutations for :url_launcher_android:prepareDebugArtProfile (Thread[#549,included builds,5,main]) started.
+[        ] :url_launcher_android:prepareDebugArtProfile (Thread[#549,included builds,5,main]) started.
+[        ] > Task :url_launcher_android:prepareDebugArtProfile UP-TO-DATE
+[        ] Caching disabled for task ':url_launcher_android:prepareDebugArtProfile' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':url_launcher_android:prepareDebugArtProfile' as it is up-to-date.
+[        ] Resolve mutations for :url_launcher_android:prepareLintJarForPublish (Thread[#549,included builds,5,main]) started.
+[        ] :url_launcher_android:prepareLintJarForPublish (Thread[#549,included builds,5,main]) started.
+[        ] > Task :url_launcher_android:prepareLintJarForPublish UP-TO-DATE
+[        ] Caching disabled for task ':url_launcher_android:prepareLintJarForPublish' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':url_launcher_android:prepareLintJarForPublish' as it is up-to-date.
+[        ] Resolve mutations for :url_launcher_android:mergeDebugJavaResource (Thread[#549,included builds,5,main]) started.
+[        ] :url_launcher_android:mergeDebugJavaResource (Thread[#549,included builds,5,main]) started.
+[        ] > Task :url_launcher_android:mergeDebugJavaResource UP-TO-DATE
+[        ] Caching disabled for task ':url_launcher_android:mergeDebugJavaResource' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':url_launcher_android:mergeDebugJavaResource' as it is up-to-date.
+[        ] Resolve mutations for :url_launcher_android:syncDebugLibJars (Thread[#549,included builds,5,main]) started.
+[        ] :url_launcher_android:syncDebugLibJars (Thread[#549,included builds,5,main]) started.
+[        ] > Task :url_launcher_android:syncDebugLibJars UP-TO-DATE
+[        ] Caching disabled for task ':url_launcher_android:syncDebugLibJars' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':url_launcher_android:syncDebugLibJars' as it is up-to-date.
+[        ] Resolve mutations for :url_launcher_android:bundleDebugAar (Thread[#549,included builds,5,main]) started.
+[        ] :url_launcher_android:bundleDebugAar (Thread[#549,included builds,5,main]) started.
+[        ] > Task :url_launcher_android:bundleDebugAar UP-TO-DATE
+[        ] Caching disabled for task ':url_launcher_android:bundleDebugAar' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':url_launcher_android:bundleDebugAar' as it is up-to-date.
+[        ] Resolve mutations for :url_launcher_android:assembleDebug (Thread[#549,included builds,5,main]) started.
+[        ] :url_launcher_android:assembleDebug (Thread[#549,included builds,5,main]) started.
+[        ] > Task :url_launcher_android:assembleDebug UP-TO-DATE
+[        ] Skipping task ':url_launcher_android:assembleDebug' as it has no actions.
+[        ] Resolve mutations for :webview_flutter_android:stripDebugDebugSymbols (Thread[#559,Execution worker Thread 10,5,main]) started.
+[        ] :webview_flutter_android:stripDebugDebugSymbols (Thread[#559,Execution worker Thread 10,5,main]) started.
+[        ] > Task :webview_flutter_android:stripDebugDebugSymbols NO-SOURCE
+[        ] Skipping task ':webview_flutter_android:stripDebugDebugSymbols' as it has no source files and no previous output files.
+[        ] Resolve mutations for :webview_flutter_android:copyDebugJniLibsProjectAndLocalJars (Thread[#559,Execution worker Thread 10,5,main]) started.
+[        ] :webview_flutter_android:copyDebugJniLibsProjectAndLocalJars (Thread[#559,Execution worker Thread 10,5,main]) started.
+[        ] > Task :webview_flutter_android:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+[        ] Caching disabled for task ':webview_flutter_android:copyDebugJniLibsProjectAndLocalJars' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':webview_flutter_android:copyDebugJniLibsProjectAndLocalJars' as it is up-to-date.
+[        ] Resolve mutations for :webview_flutter_android:extractDebugAnnotations (Thread[#559,Execution worker Thread 10,5,main]) started.
+[        ] :webview_flutter_android:extractDebugAnnotations (Thread[#553,Execution worker Thread 4,5,main]) started.
+[        ] > Task :webview_flutter_android:extractDebugAnnotations UP-TO-DATE
+[        ] Caching disabled for task ':webview_flutter_android:extractDebugAnnotations' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':webview_flutter_android:extractDebugAnnotations' as it is up-to-date.
+[        ] Resolve mutations for :webview_flutter_android:extractDeepLinksForAarDebug (Thread[#553,Execution worker Thread 4,5,main]) started.
+[        ] :webview_flutter_android:extractDeepLinksForAarDebug (Thread[#553,Execution worker Thread 4,5,main]) started.
+[        ] > Task :webview_flutter_android:extractDeepLinksForAarDebug UP-TO-DATE
+[        ] Caching disabled for task ':webview_flutter_android:extractDeepLinksForAarDebug' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':webview_flutter_android:extractDeepLinksForAarDebug' as it is up-to-date.
+[        ] Resolve mutations for :webview_flutter_android:mergeDebugGeneratedProguardFiles (Thread[#553,Execution worker Thread 4,5,main]) started.
+[        ] :webview_flutter_android:mergeDebugGeneratedProguardFiles (Thread[#558,Execution worker Thread 9,5,main]) started.
+[        ] > Task :webview_flutter_android:mergeDebugGeneratedProguardFiles UP-TO-DATE
+[        ] Caching disabled for task ':webview_flutter_android:mergeDebugGeneratedProguardFiles' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':webview_flutter_android:mergeDebugGeneratedProguardFiles' as it is up-to-date.
+[        ] Resolve mutations for :webview_flutter_android:mergeDebugConsumerProguardFiles (Thread[#558,Execution worker Thread 9,5,main]) started.
+[        ] :webview_flutter_android:mergeDebugConsumerProguardFiles (Thread[#558,Execution worker Thread 9,5,main]) started.
+[        ] > Task :webview_flutter_android:mergeDebugConsumerProguardFiles UP-TO-DATE
+[        ] Caching disabled for task ':webview_flutter_android:mergeDebugConsumerProguardFiles' because:
+[        ]   Build cache is disabled
+[        ]   Simple merging task
+[        ] Skipping task ':webview_flutter_android:mergeDebugConsumerProguardFiles' as it is up-to-date.
+[        ] Resolve mutations for :webview_flutter_android:prepareDebugArtProfile (Thread[#558,Execution worker Thread 9,5,main]) started.
+[        ] :webview_flutter_android:prepareDebugArtProfile (Thread[#558,Execution worker Thread 9,5,main]) started.
+[        ] > Task :webview_flutter_android:prepareDebugArtProfile UP-TO-DATE
+[        ] Caching disabled for task ':webview_flutter_android:prepareDebugArtProfile' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':webview_flutter_android:prepareDebugArtProfile' as it is up-to-date.
+[        ] Resolve mutations for :webview_flutter_android:prepareLintJarForPublish (Thread[#558,Execution worker Thread 9,5,main]) started.
+[        ] :webview_flutter_android:prepareLintJarForPublish (Thread[#558,Execution worker Thread 9,5,main]) started.
+[        ] > Task :webview_flutter_android:prepareLintJarForPublish UP-TO-DATE
+[        ] Caching disabled for task ':webview_flutter_android:prepareLintJarForPublish' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':webview_flutter_android:prepareLintJarForPublish' as it is up-to-date.
+[        ] Resolve mutations for :webview_flutter_android:mergeDebugJavaResource (Thread[#558,Execution worker Thread 9,5,main]) started.
+[        ] :webview_flutter_android:mergeDebugJavaResource (Thread[#558,Execution worker Thread 9,5,main]) started.
+[        ] > Task :webview_flutter_android:mergeDebugJavaResource UP-TO-DATE
+[        ] Caching disabled for task ':webview_flutter_android:mergeDebugJavaResource' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':webview_flutter_android:mergeDebugJavaResource' as it is up-to-date.
+[        ] Resolve mutations for :webview_flutter_android:syncDebugLibJars (Thread[#558,Execution worker Thread 9,5,main]) started.
+[        ] :webview_flutter_android:syncDebugLibJars (Thread[#558,Execution worker Thread 9,5,main]) started.
+[        ] > Task :webview_flutter_android:syncDebugLibJars UP-TO-DATE
+[        ] Caching disabled for task ':webview_flutter_android:syncDebugLibJars' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':webview_flutter_android:syncDebugLibJars' as it is up-to-date.
+[        ] Resolve mutations for :webview_flutter_android:bundleDebugAar (Thread[#558,Execution worker Thread 9,5,main]) started.
+[        ] :webview_flutter_android:bundleDebugAar (Thread[#558,Execution worker Thread 9,5,main]) started.
+[        ] > Task :webview_flutter_android:bundleDebugAar UP-TO-DATE
+[        ] Caching disabled for task ':webview_flutter_android:bundleDebugAar' because:
+[        ]   Build cache is disabled
+[        ]   Caching has been disabled for the task
+[        ] Skipping task ':webview_flutter_android:bundleDebugAar' as it is up-to-date.
+[        ] Resolve mutations for :webview_flutter_android:assembleDebug (Thread[#558,Execution worker Thread 9,5,main]) started.
+[        ] :webview_flutter_android:assembleDebug (Thread[#558,Execution worker Thread 9,5,main]) started.
+[        ] > Task :webview_flutter_android:assembleDebug UP-TO-DATE
+[        ] Skipping task ':webview_flutter_android:assembleDebug' as it has no actions.
+[ +597 ms] [Incubating] Problems report is available at: file:///D:/Project/Gunung%20Gede/gunung-gede-marketplace-backup/hiker_mobile_app/build/reports/problems/problems-report.html
+[        ] Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+[        ] You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+[        ] For more on this, please refer to https://docs.gradle.org/8.14/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+[        ] BUILD SUCCESSFUL in 4s
+[        ] 671 actionable tasks: 19 executed, 652 up-to-date
+[  +40 ms] Watched directory hierarchies: [C:\Users\Andi\flutter\packages\flutter_tools\gradle, D:\Project\Gunung Gede\gunung-gede-marketplace-backup\hiker_mobile_app\android]
+[  +20 ms] Running Gradle task 'assembleDebug'... (completed in 4.5s)
+[  +56 ms] Calculate SHA1: LocalDirectory: 'D:\Project\Gunung Gede\gunung-gede-marketplace-backup\hiker_mobile_app\build\app\outputs\flutter-apk'/app-debug.apk
+[ +942 ms] ΓêÜ Built build\app\outputs\flutter-apk\app-debug.apk
+[  +48 ms] "flutter apk" took 6,447ms.
+[ +155 ms] Running 1 shutdown hook
+[   +1 ms] Shutdown hooks complete
+[  +29 ms] exiting with code 0
