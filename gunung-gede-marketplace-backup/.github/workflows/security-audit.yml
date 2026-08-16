@@ -1,0 +1,44 @@
+# Audit keamanan otomatis — jalan di SETIAP PR + push ke master + mingguan:
+#   1) secret scan (gitleaks)   — deteksi kredensial / API key / token ter-commit
+#   2) scan kerentanan dependensi (OSV) — composer.lock, pubspec.lock (kedua app),
+#      package-lock.json — dicek ke database OSV (termasuk GitHub Advisory)
+#
+# Catatan: run pertama bisa menemukan temuan yang perlu dibersihkan — itu
+# memang tujuannya. Bereskan di PR terkait, bukan dengan menonaktifkan job.
+
+name: Security Audit
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+  schedule:
+    - cron: '0 2 * * 1' # Senin 02:00 UTC
+  workflow_dispatch:
+
+jobs:
+  secrets:
+    name: Secret scan (gitleaks)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download gitleaks
+        run: |
+          curl -sSfL https://github.com/gitleaks/gitleaks/releases/download/v8.18.4/gitleaks_8.18.4_linux_x64.tar.gz | tar -xz gitleaks
+      - name: Scan secrets
+        run: ./gitleaks detect --source . --no-banner --exit-code 1
+
+  deps:
+    name: Dependency vulnerabilities (OSV)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: google/osv-scanner/action@v1
+        with:
+          scan-args: |-
+            --recursive
+            .

@@ -1,0 +1,30 @@
+# Dependabot: buka PR otomatis untuk dependensi yang outdated / punya
+# kerentanan — komponen dari "security audit" yang berjalan terus-menerus.
+# Aktif otomatis begitu file ini ter-push (perlu meng-enable Dependabot
+# alerts di Settings → Code security, sekali saja).
+
+version: 2
+updates:
+  - package-ecosystem: composer
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 10
+
+  - package-ecosystem: npm
+    directory: /gunung-gede-marketplace-backup
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 10
+
+  - package-ecosystem: pub
+    directory: /gunung-gede-marketplace-backup/hiker_mobile_app
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 10
+
+  - package-ecosystem: pub
+    directory: /gunung-gede-marketplace-backup/basecamp_mobile_app
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 10
