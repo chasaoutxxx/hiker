@@ -70,7 +70,7 @@ dependencies:
   # =========================
   # NOTIFICATION
   # =========================
-  flutter_local_notifications: ^17.2.4
+  flutter_local_notifications: ^22.3.0
 
   # =========================
   # URL
