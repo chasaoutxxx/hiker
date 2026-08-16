@@ -14,7 +14,7 @@
         "react-router-dom": "^7.18.1"
     },
     "devDependencies": {
-        "@tailwindcss/vite": "^4.0.0",
+        "@tailwindcss/vite": "^4.3.3",
         "@vitejs/plugin-react": "^4.7.0",
         "axios": "^1.7.4",
         "concurrently": "^9.0.1",
