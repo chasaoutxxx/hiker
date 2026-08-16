@@ -1,0 +1,828 @@
+﻿<!DOCTYPE html>
+<html lang="id" class="bg-gede-700">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masuk - GEDEBOOKING - Gede Booking</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Platform booking tiket pendakian Gunung Gede Pangrango.">
+    <meta name="keywords" content="gunung gede, pendakian, booking tiket, basecamp, pangrango">
+    <meta name="author" content="Gede Booking">
+    <link rel="canonical" href="http://localhost:8000/login">
+
+    <!-- Favicon & Touch Icons -->
+    <link rel="icon" type="image/png" sizes="32x32" href="http://localhost:8000/favicon.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="http://localhost:8000/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="http://localhost:8000/apple-touch-icon.png">
+    <link rel="shortcut icon" href="http://localhost:8000/favicon.ico">
+
+    <!-- Open Graph -->
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:site_name" content="GEDEBOOKING">
+    <meta property="og:title" content="">
+    <meta property="og:description" content="">
+    <meta property="og:image" content="http://localhost:8000/storage/settings/logo/ChatGPTImage21Jul2026104023_6a616363841ad_1784767331.webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="http://localhost:8000/login">
+    <meta property="og:type" content="website">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="http://localhost:8000/login">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="">
+    <meta name="twitter:description" content="">
+
+    <!-- JSON-LD Organization / LocalBusiness -->
+    <script type="application/ld+json">
+    {
+        "&lt;?php $__contextArgs = [];
+if (context()-&gt;has($__contextArgs[0])) :
+if (isset($value)) { $__contextPrevious[] = $value; }
+$value = context()-&gt;get($__contextArgs[0]); ?&gt;": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "GEDEBOOKING",
+        "url": "http://localhost:8000",
+        "logo": "http://localhost:8000/storage/settings/logo/ChatGPTImage21Jul2026104023_6a616363841ad_1784767331.webp",
+        "description": "Platform booking tiket pendakian Gunung Gede Pangrango.",
+        "areaServed": "Indonesia",
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+62",
+            "contactType": "customer service"
+        },
+        "sameAs": [
+            "#",
+            "#"
+        ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "&lt;?php $__contextArgs = [];
+if (context()-&gt;has($__contextArgs[0])) :
+if (isset($value)) { $__contextPrevious[] = $value; }
+$value = context()-&gt;get($__contextArgs[0]); ?&gt;": "https://schema.org",
+        "@type": "WebSite",
+        "name": "GEDEBOOKING",
+        "url": "http://localhost:8000",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "http://localhost:8000/basecamps?search={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+        
+    <!-- Font Awesome Preloads -->
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-regular-400.woff2" as="font" type="font/woff2" crossorigin>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+    window.reviewFunctionsReady = true;
+    function openReviewModal(bookingUuid, basecampName) {
+        var form = document.getElementById('reviewForm');
+        if (!form) return;
+        form.action = '/dashboard/booking/' + bookingUuid + '/review';
+        var nameEl = document.getElementById('modalBasecampName');
+        if (nameEl) nameEl.textContent = basecampName;
+        var ratingInput = document.getElementById('reviewRatingInput');
+        if (ratingInput) ratingInput.value = 5;
+        setRating(5);
+        var commentEl = document.getElementById('comment');
+        if (commentEl) commentEl.value = '';
+        var modal = document.getElementById('reviewModal');
+        if (modal) { modal.classList.remove('hidden'); document.body.style.overflow = 'hidden'; }
+    }
+    function closeReviewModal() {
+        var modal = document.getElementById('reviewModal');
+        if (modal) modal.classList.add('hidden');
+        document.body.style.overflow = '';
+    }
+    function setRating(ratingValue) {
+        var input = document.getElementById('reviewRatingInput');
+        if (input) input.value = ratingValue;
+        for (var i = 1; i <= 5; i++) {
+            var el = document.getElementById('star-' + i);
+            if (!el) continue;
+            var icon = el.querySelector('i');
+            if (icon) icon.className = i <= ratingValue ? 'fa-solid fa-star text-amber-500' : 'fa-regular fa-star text-slate-500';
+        }
+    }
+    </script>
+
+    <!-- Styles & Scripts via Vite (Pre-compiled Tailwind v4) -->
+    <script type="module" src="http://192.168.0.254:5179/@vite/client"></script><link rel="stylesheet" href="http://192.168.0.254:5179/resources/css/app.css" /><script type="module" src="http://192.168.0.254:5179/resources/js/app.js"></script>
+        <style>
+        html, body {
+            max-width: 100%;
+            overflow-x: hidden;
+        }
+        .glass-card {
+            width: 100%;
+            background: #ffffff;
+            border: 1px solid rgba(229, 231, 235, 0.7);
+            border-radius: 16px;
+            box-shadow: 0 10px 25px -5px rgba(1, 45, 29, 0.04), 0 8px 10px -6px rgba(1, 45, 29, 0.02);
+        }
+        .card {
+            background: #ffffff;
+            border: 1px solid rgba(229, 231, 235, 0.7);
+            
+            padding: 24px;
+            box-shadow: 0 4px 20px -2px rgba(1, 45, 29, 0.04), 0 2px 8px -1px rgba(1, 45, 29, 0.02);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hoverable:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        .card-nopadding {
+            padding: 0;
+        }
+        .card-divider {
+            border: none;
+            border-top: 1px solid rgba(229, 231, 235, 0.7);
+            margin: 16px 0;
+        }
+        .card-inner {
+            background: #f4fbf7;
+            border: 1px solid #d0efdb;
+            
+            padding: 12px;
+            box-shadow: inset 0 1px 2px rgba(1, 45, 29, 0.02);
+        }
+        html {
+            scroll-padding-top: 5rem;
+            scroll-behavior: smooth;
+        }
+        body {
+            min-height: 100vh;
+        }
+        section[id], div[id], article[id], header[id] {
+            scroll-margin-top: 8rem;
+        }
+
+        button:active, .btn:active, a.btn:active, [type="submit"]:active {
+            transform: scale(0.98) !important;
+        }
+
+        /* ── Skeleton Loading ── */
+        .skeleton-pulse {
+            background: linear-gradient(90deg, #e5e7eb 25%, #f3f4f6 50%, #e5e7eb 75%);
+            background-size: 200% 100%;
+            animation: skeleton-shimmer 1.5s ease-in-out infinite;
+            
+        }
+        .skeleton-line {
+            height: 0.75rem;
+            margin-bottom: 0.5rem;
+            width: 100%;
+        }
+        .skeleton-line:last-child { width: 60%; }
+        .skeleton-line-sm { height: 0.5rem; width: 40%; margin-bottom: 0.5rem; }
+        .skeleton-block {
+            height: 8rem;
+            width: 100%;
+            margin-bottom: 0.75rem;
+        }
+        .skeleton-card {
+            background: #fff;
+            border: 1px solid #e5e7eb;
+            padding: 1rem;
+        }
+        @keyframes skeleton-shimmer {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+        
+        /* CS Online Glow & Float Effect */
+        @keyframes pulse-cs {
+            0% { box-shadow: 0 0 0 0 rgba(20, 83, 45, 0.5); }
+            70% { box-shadow: 0 0 0 12px rgba(20, 83, 45, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(20, 83, 45, 0); }
+        }
+        @keyframes float-up-down {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-4px); }
+            100% { transform: translateY(0px); }
+        }
+        .btn-cs-glow {
+            animation: pulse-cs 2s infinite, float-up-down 3s ease-in-out infinite;
+        }
+    </style>
+    <!-- PWA Settings -->
+    <link rel="manifest" href="http://localhost:8000/manifest.json">
+    <meta name="theme-color" content="#012D1D">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="GGM Gede">
+    <link rel="apple-touch-icon" href="http://localhost:8000/icon-192.png">
+    <link rel="icon" href="http://localhost:8000/favicon.ico" sizes="48x48">
+    <link rel="icon" href="http://localhost:8000/icon-192.png" sizes="192x192" type="image/png">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8KM1C068L"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-J8KM1C068L');
+    </script>
+</head>
+<body class="bg-gede-50 text-gede-700 min-h-screen flex flex-col font-sans" style="border:0;">
+
+    <!-- ═══════════════════════════════════════════════
+         TOP NAVBAR — Clean & Professional
+    ════════════════════════════════════════════════ -->
+    <nav class="fixed inset-x-0 top-0 z-[90] bg-[#012d1d] text-white" style="box-shadow: 0 4px 16px rgba(1, 45, 29, 0.45), 0 1px 4px rgba(1, 45, 29, 0.25);">
+
+        
+        <!-- ── MOBILE NAVBAR (< 1024px) ── -->
+        <div class="lg:hidden">
+            <div class="px-4 flex items-center justify-between h-16 gap-3">
+
+                <!-- Left: Logo + Brand -->
+                <a href="http://localhost:8000" class="flex items-center gap-3 shrink-0 hover:opacity-85 transition-opacity duration-200">
+                                            <img src="http://localhost:8000/img-thumb/120/120/settings/logo/ChatGPTImage21Jul2026104023_6a616363841ad_1784767331.webp"
+                             alt="GEDEBOOKING" width="48" height="48"
+                             class="w-12 h-12 object-contain rounded-2xl shadow-md">
+                                        <div class="flex flex-col leading-none">
+                        <span class="text-base font-black text-white tracking-tight font-outfit uppercase">Gede<span class="text-emerald-400">Booking</span></span>
+                    </div>
+                </a>
+
+                <!-- Right: Action Buttons -->
+                <div class="flex items-center gap-3 sm:gap-4.5">
+                                        <a href="https://wa.me/6282119693171" target="_blank" rel="noopener" style="border-radius: 9999px !important;"
+                       class="btn-cs-glow relative flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 bg-gradient-to-tr from-gede-600 to-gede-500 border border-white/20 hover:border-white/60 transition-all duration-300 text-white shadow-lg overflow-hidden group" title="CS WhatsApp">
+                        <div class="absolute inset-0 bg-white/10 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out"></div>
+                        <div class="relative z-10 flex items-center justify-center">
+                            <i class="fa-brands fa-whatsapp text-xl sm:text-2xl drop-shadow-md group-hover:scale-110 transition-transform duration-300"></i>
+                            <span class="absolute -top-1 -right-1 flex h-2.5 w-2.5 sm:h-3 sm:w-3">
+                                <span style="border-radius: 9999px !important;" class="animate-ping absolute inline-flex h-full w-full bg-[#fcd34d] opacity-75"></span>
+                                <span style="border-radius: 9999px !important;" class="relative inline-flex h-2.5 w-2.5 sm:h-3 sm:w-3 bg-[#fbbf24] border border-[#012D1D]"></span>
+                            </span>
+                        </div>
+                    </a>
+                                                            <a href="http://localhost:8000/login" class="text-white/80 hover:text-white transition-all duration-200 text-sm font-bold flex items-center gap-1">
+                        <i class="fa-solid fa-circle-user text-lg sm:text-xl"></i>
+                        <span class="hidden xs:inline">Masuk</span>
+                    </a>
+                                    </div>
+            </div>
+        </div>
+
+        <!-- ── DESKTOP NAVBAR (>= 1024px) ── -->
+        <div class="hidden lg:block bg-[#012D1D] text-white">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-16">
+
+                    <!-- Left: Logo & Subtitle -->
+                    <a href="http://localhost:8000" class="flex items-center gap-3 shrink-0 group">
+                                                    <img src="http://localhost:8000/img-thumb/120/120/settings/logo/ChatGPTImage21Jul2026104023_6a616363841ad_1784767331.webp" alt="GEDEBOOKING" width="48" height="48" class="w-12 h-12 object-contain rounded-2xl shadow-md group-hover:scale-105 transition-transform duration-300">
+                                                <div class="flex flex-col leading-tight">
+                            <span class="text-lg font-black tracking-tight text-white font-outfit uppercase">GEDE<span class="font-light">BOOKING</span></span>
+                            <span class="text-[10px] font-semibold text-white/70 tracking-wide">Pendakian Gunung Gede Pangrango</span>
+                        </div>
+                    </a>
+
+                    <!-- Center Navigation Menu -->
+                    <div class="flex items-center gap-1.5 py-2">
+
+                        <!-- Beranda -->
+                        <a href="http://localhost:8000" 
+                           class="flex items-center gap-2 px-4 py-2 rounded-xl text-xs transition-all duration-200 text-white/80 font-medium hover:text-white hover:bg-white/10">
+                            <i class="fa-solid fa-house text-sm text-white/70"></i>
+                            <span>Beranda</span>
+                        </a>
+
+                        <!-- Booking -->
+                        <a href="http://localhost:8000/trails" 
+                           class="flex items-center gap-2 px-4 py-2 rounded-xl text-xs transition-all duration-200 text-white/80 font-medium hover:text-white hover:bg-white/10">
+                            <i class="fa-solid fa-calendar-days text-sm text-white/70"></i>
+                            <span>Booking</span>
+                        </a>
+
+                        <!-- Basecamp -->
+                        <a href="http://localhost:8000/basecamps" 
+                           class="flex items-center gap-2 px-4 py-2 rounded-xl text-xs transition-all duration-200 text-white/80 font-medium hover:text-white hover:bg-white/10">
+                            <i class="fa-solid fa-tent text-sm text-white/70"></i>
+                            <span>Basecamp</span>
+                        </a>
+
+                        <!-- Regulasi -->
+                        <a href="http://localhost:8000/regulasi-pendakian" 
+                           class="flex items-center gap-2 px-4 py-2 rounded-xl text-xs transition-all duration-200 text-white/80 font-medium hover:text-white hover:bg-white/10">
+                            <i class="fa-solid fa-scroll text-sm text-white/70"></i>
+                            <span>Regulasi</span>
+                        </a>
+
+                    </div>
+
+                    <!-- Right Controls -->
+                    <div class="flex items-center gap-3">
+
+                                                <!-- Chat CS Pill Button with Premium Dropdown Card -->
+                        <div class="relative" id="csDropdownContainer">
+                            <!-- Pill Button -->
+                            <button type="button" id="csDropdownBtn"
+                                    class="text-white px-4 py-1.5 flex items-center gap-2.5 shadow-md transition-all duration-200 cursor-pointer hover:brightness-110 active:scale-[0.97]"
+                                    style="border-radius: 9999px !important; background-color: #1A7A4A !important; border: 1px solid rgba(255,255,255,0.2) !important;">
+                                <i class="fa-brands fa-whatsapp text-xl text-white"></i>
+                                <div class="flex flex-col items-start leading-tight text-left">
+                                    <span class="text-[12px] font-extrabold text-white tracking-wide">Chat CS</span>
+                                    <span class="text-[10px] text-white/90 font-medium flex items-center gap-1">
+                                        Online <span class="w-2 h-2 rounded-full inline-block" style="background-color: #34d399 !important; border-radius: 9999px !important;"></span>
+                                    </span>
+                                </div>
+                                <i class="fa-solid fa-chevron-down text-[11px] text-white ml-0.5 transition-transform duration-200" id="csChevron"></i>
+                            </button>
+
+                            <!-- Premium Dropdown Card -->
+                            <div id="csDropdownCard"
+                                 class="absolute right-0 top-[calc(100%+12px)] w-[310px] bg-white border border-slate-200 overflow-hidden hidden"
+                                 style="border-radius: 18px !important; background-color: #ffffff !important; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25), 0 10px 20px -5px rgba(0, 0, 0, 0.12) !important; z-index: 999999 !important; animation: fadeSlideDown 0.18s ease-out both;">
+
+                                <!-- Header CS -->
+                                <div class="flex items-center gap-3.5 px-5 pt-5 pb-4 border-b border-slate-100" style="background-color: #ffffff !important;">
+                                    <div class="w-12 h-12 shrink-0 overflow-hidden flex items-center justify-center">
+                                        <img src="http://localhost:8000/images/cs-avatar.svg" alt="Customer Service" class="w-12 h-12 object-contain" style="border-radius: 9999px !important;">
+                                    </div>
+                                    <div class="flex-1 min-w-0">
+                                        <div class="flex items-center gap-2">
+                                            <span class="font-extrabold text-slate-900 text-sm tracking-tight">Customer Service</span>
+                                            <span class="inline-flex items-center gap-1 text-[10px] font-bold px-2.5 py-0.5" style="border-radius: 9999px !important; background-color: #e8f5e9 !important; color: #1a7a4a !important;">
+                                                <span class="w-2 h-2 rounded-full" style="background-color: #1a7a4a !important; border-radius: 9999px !important;"></span> Online
+                                            </span>
+                                        </div>
+                                        <p class="text-[11px] font-medium text-slate-500 mt-0.5">Kami siap membantu Anda 👋</p>
+                                    </div>
+                                </div>
+
+                                <!-- Info Rows (Monochrome Green Icons - No multi-color backgrounds) -->
+                                <div class="px-5 py-4 space-y-4" style="background-color: #ffffff !important;">
+                                    <div class="flex items-start gap-3.5">
+                                        <div class="w-6 h-6 flex items-center justify-center shrink-0 mt-0.5">
+                                            <i class="fa-solid fa-bolt text-base" style="color: #1a7a4a !important;"></i>
+                                        </div>
+                                        <div>
+                                            <p class="text-[12px] font-extrabold text-slate-900 leading-tight">Respon cepat</p>
+                                            <p class="text-[11px] font-medium text-slate-500 mt-0.5">Kami balas dalam ± 2 menit</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-3.5">
+                                        <div class="w-6 h-6 flex items-center justify-center shrink-0 mt-0.5">
+                                            <i class="fa-regular fa-clock text-base" style="color: #1a7a4a !important;"></i>
+                                        </div>
+                                        <div>
+                                            <p class="text-[12px] font-extrabold text-slate-900 leading-tight">Jam Layanan</p>
+                                            <p class="text-[11px] font-medium text-slate-500 mt-0.5">08.00 - 21.00 WIB</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-3.5">
+                                        <div class="w-6 h-6 flex items-center justify-center shrink-0 mt-0.5">
+                                            <i class="fa-regular fa-comment-dots text-base" style="color: #1a7a4a !important;"></i>
+                                        </div>
+                                        <div>
+                                            <p class="text-[12px] font-extrabold text-slate-900 leading-tight">Layanan Kami</p>
+                                            <p class="text-[11px] font-medium text-slate-500 mt-0.5">Booking, Informasi Jalur, Basecamp, dll</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- WhatsApp CTA Button -->
+                                <div class="px-5 pb-5 pt-1" style="background-color: #ffffff !important;">
+                                    <a href="https://wa.me/6282119693171" target="_blank" rel="noopener"
+                                       class="w-full font-bold py-3.5 px-4 flex items-center justify-center gap-2.5 text-xs transition-all shadow-md hover:brightness-110 active:scale-[0.98]"
+                                       style="background-color: #1A7A4A !important; color: #ffffff !important; border-radius: 14px !important; display: flex !important; text-decoration: none !important;">
+                                        <i class="fa-brands fa-whatsapp text-xl text-white"></i>
+                                        <span class="text-white font-extrabold text-sm">Chat via WhatsApp</span>
+                                    </a>
+                                    <p class="text-center text-[10px] font-medium text-slate-400 mt-2.5">Klik untuk memulai percakapan</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <style>
+                            @keyframes fadeSlideDown {
+                                from { opacity: 0; transform: translateY(-6px); }
+                                to   { opacity: 1; transform: translateY(0); }
+                            }
+                        </style>
+                        <script>
+                            (function() {
+                                const btn  = document.getElementById('csDropdownBtn');
+                                const card = document.getElementById('csDropdownCard');
+                                const chev = document.getElementById('csChevron');
+                                if (!btn || !card) return;
+                                let open = false;
+                                function toggleDropdown(show) {
+                                    open = show;
+                                    card.classList.toggle('hidden', !show);
+                                    card.style.animation = show ? 'fadeSlideDown 0.18s ease-out both' : '';
+                                    chev.style.transform = show ? 'rotate(180deg)' : '';
+                                }
+                                btn.addEventListener('click', function(e) { e.stopPropagation(); toggleDropdown(!open); });
+                                document.addEventListener('click', function(e) { if (open && !card.contains(e.target)) toggleDropdown(false); });
+                                document.addEventListener('keydown', function(e) { if (e.key === 'Escape' && open) toggleDropdown(false); });
+                            })();
+                        </script>
+                        
+
+                                                    <a href="http://localhost:8000/login" class="w-8 h-8 rounded-full border border-white/30 hover:border-white/70 bg-white/10 hover:bg-white/20 transition flex items-center justify-center text-white" title="Masuk">
+                                <i class="fa-solid fa-circle-user text-base"></i>
+                            </a>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- ═══════════════════════════════════════════════
+         BOTTOM NAVIGATION — Mobile Only (Premium Design)
+    ════════════════════════════════════════════════ -->
+    <nav id="bottomNav" class="lg:hidden fixed inset-x-0 bottom-0 z-[89]" style="padding-bottom:env(safe-area-inset-bottom,0px)">
+        <div class="bg-[#012d1d] border-t border-white/10" style="padding-bottom:env(safe-area-inset-bottom,0px)">
+            <div class="flex items-center h-[60px]">
+
+                <!-- Beranda -->
+                <a href="http://localhost:8000"
+                   class="flex-1 flex flex-col items-center justify-center h-full gap-0.5 relative group text-white/45 transition-colors duration-200">
+                                        <i class="fa-solid fa-house text-base leading-none"></i>
+                    <span class="text-[9px] font-black tracking-wide leading-none">Beranda</span>
+                </a>
+
+                <!-- Basecamp -->
+                <a href="http://localhost:8000/basecamps"
+                   class="flex-1 flex flex-col items-center justify-center h-full gap-0.5 relative group text-white/45 transition-colors duration-200">
+                                        <i class="fa-solid fa-campground text-base leading-none"></i>
+                    <span class="text-[9px] font-black tracking-wide leading-none">Basecamp</span>
+                </a>
+
+                <!-- Jalur -->
+                <a href="http://localhost:8000/trails"
+                   class="flex-1 flex flex-col items-center justify-center h-full gap-0.5 relative group text-white/45 transition-colors duration-200">
+                                        <i class="fa-solid fa-route text-base leading-none"></i>
+                    <span class="text-[9px] font-black tracking-wide leading-none">Jalur</span>
+                </a>
+
+                <!-- Akun -->
+                                <a href="http://localhost:8000/login"
+                   class="flex-1 flex flex-col items-center justify-center h-full gap-0.5 relative group text-[#0d9488] transition-colors duration-200">
+                                        <span class="absolute top-0 inset-x-0 h-[2px] bg-[#0d9488] rounded-b-full"></span>
+                                        <i class="fa-solid fa-circle-user text-base leading-none"></i>
+                    <span class="text-[9px] font-black tracking-wide leading-none">Masuk</span>
+                </a>
+                
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Bottom Nav Always Visible — no auto-hide -->
+
+    <!-- Bottom Navigation Styling & Interactions -->
+    <style>
+        /* Safe area padding for devices with notch/home indicator */
+        @media (max-width: 768px) {
+            #bottomNav {
+                padding-bottom: env(safe-area-inset-bottom, 0);
+            }
+        }
+        /* Desktop - Hide bottom nav completely */
+        @media (min-width: 1024px) {
+            #bottomNav {
+                display: none !important;
+            }
+        }
+    </style>
+
+    <!-- Main Content -->
+    <main class="flex-grow pb-24 lg:pb-0 pt-16 lg:pt-16">
+        
+        
+        <div class="min-h-[calc(100vh-4rem)] bg-gradient-to-br from-gede-700 via-emerald-900 to-gede-600 flex items-center justify-center py-12 px-4 relative overflow-hidden">
+    <div class="absolute inset-0 pointer-events-none">
+        <div class="absolute bottom-0 left-0 right-0 h-48 opacity-20">
+            <svg viewBox="0 0 1440 320" class="w-full h-full" preserveAspectRatio="none">
+                <path fill="#0D9488" d="M0,224L80,197.3C160,171,320,117,480,112C640,107,800,149,960,154.7C1120,160,1280,128,1360,112L1440,96L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,80,320L0,320Z"/>
+            </svg>
+        </div>
+        <div class="absolute top-1/4 -left-20 w-72 h-72 bg-teal-400/15 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-1/4 -right-20 w-96 h-96 bg-emerald-400/10 rounded-full blur-3xl"></div>
+    </div>
+
+    <div class="w-full max-w-md relative z-10">
+        <div class="bg-white rounded-3xl shadow-2xl shadow-gede-900/40 overflow-hidden">
+            <div class="bg-gradient-to-r from-teal-600 to-emerald-600 px-8 pt-10 pb-8 text-center relative">
+                <div class="absolute top-0 left-0 right-0 h-1 bg-white/20"></div>
+                <div class="inline-flex items-center justify-center w-16 h-16 bg-white/20 backdrop-blur-sm rounded-2xl mb-4 ring-2 ring-white/30">
+                    <i class="fa-solid fa-mountain text-3xl text-white"></i>
+                </div>
+                <h1 class="text-2xl font-black font-outfit text-white tracking-tight">Selamat Datang</h1>
+                <p class="text-white/70 text-sm mt-1.5 font-medium">Masuk ke akun untuk melanjutkan pemesanan</p>
+            </div>
+
+            <div class="px-8 pt-8 pb-8">
+                                
+                <form action="http://localhost:8000/login" method="POST">
+                    <input type="hidden" name="_token" value="X4DaeXI00hgJSEsB7yzQYcSZomDYrRurntf4Q38O" autocomplete="off">
+                    <div class="space-y-1 mb-5">
+                        <label for="email" class="block text-[11px] font-bold text-gede-700 uppercase tracking-[1px]">Email atau WhatsApp</label>
+                        <div class="relative group">
+                            <span class="absolute inset-y-0 left-0 pl-4 flex items-center text-slate-400 group-focus-within:text-gede-500 transition-colors">
+                                <i class="fa-solid fa-envelope text-sm"></i>
+                            </span>
+                            <input type="text" name="email" id="email" value="" required autofocus
+                                class="pl-11 w-full border-2 border-slate-100 bg-slate-50 focus:border-gede-500 focus:bg-white focus:ring-0 shadow-sm py-3.5 px-4 text-slate-700 rounded-2xl transition-all duration-200"
+                                placeholder="contoh@domain.com">
+                        </div>
+                                            </div>
+
+                    <div class="space-y-1 mb-6">
+                        <label for="password" class="block text-[11px] font-bold text-gede-700 uppercase tracking-[1px]">Kata Sandi</label>
+                        <div class="relative group">
+                            <span class="absolute inset-y-0 left-0 pl-4 flex items-center text-slate-400 group-focus-within:text-gede-500 transition-colors">
+                                <i class="fa-solid fa-lock text-sm"></i>
+                            </span>
+                            <input type="password" name="password" id="password" required
+                                class="toggle-password pl-11 pr-11 w-full border-2 border-slate-100 bg-slate-50 focus:border-gede-500 focus:bg-white focus:ring-0 shadow-sm py-3.5 px-4 text-slate-700 rounded-2xl transition-all duration-200"
+                                placeholder="&#xb7;&#xb7;&#xb7;&#xb7;&#xb7;&#xb7;&#xb7;&#xb7;">
+                            <button type="button" class="toggle-password-btn absolute inset-y-0 right-0 flex items-center pr-4 text-slate-400 hover:text-slate-600 transition-colors">
+                                <i class="fa-regular fa-eye text-sm"></i>
+                            </button>
+                        </div>
+                                            </div>
+
+                    <div class="flex items-center justify-between mb-6">
+                        <label class="flex items-center cursor-pointer group">
+                            <input id="remember" name="remember" type="checkbox" 
+                                class="h-4 w-4 text-gede-600 focus:ring-gede-500 border-slate-300 rounded">
+                            <span class="ml-2.5 text-sm text-slate-500 font-medium group-hover:text-slate-700 transition-colors">Ingat Saya</span>
+                        </label>
+                        <a href="http://localhost:8000/forgot-password" class="text-sm text-gede-600 font-bold hover:text-gede-500 transition-colors">Lupa Kata Sandi?</a>
+                    </div>
+
+                    <div class="mb-5 flex justify-center">
+                        <div class="overflow-hidden flex justify-center scale-90 origin-center"><div class="g-recaptcha" data-sitekey=""></div></div>
+                                            </div>
+
+                    <button type="submit" class="w-full bg-gradient-to-r from-gede-600 to-gede-500 hover:from-gede-500 hover:to-gede-400 text-white font-bold py-3.5 px-4 rounded-2xl shadow-lg shadow-gede-600/25 hover:shadow-gede-600/40 transition-all duration-200 tracking-wide text-sm">
+                        Masuk Sekarang
+                    </button>
+                </form>
+
+                
+                
+                <div class="text-center mt-8">
+                    <p class="text-sm text-slate-500">Belum punya akun? <a href="http://localhost:8000/register" class="text-gede-600 font-bold hover:text-gede-500 transition-colors">Daftar Sekarang</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#012d1d] text-white pt-10 pb-24 lg:pb-8 mt-12 border-t-2 border-[#0d9488]/20">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-8 mb-8 border-b border-white/5 pb-8">
+                <!-- Branding column -->
+                <div class="col-span-2 space-y-4">
+                    <span class="text-2xl font-black font-outfit text-white tracking-tight flex items-center">
+                                                    <img src="http://localhost:8000/img-thumb/120/120/settings/logo/ChatGPTImage21Jul2026104023_6a616363841ad_1784767331.webp" alt="Logo" width="48" height="48" class="w-12 h-12 object-contain mr-3 rounded-xl shadow-sm">
+                                                GEDE<span class="text-[#0d9488]">BOOKING</span>
+                    </span>
+                    <p class="text-xs text-gray-300 max-w-sm leading-relaxed">
+                        Platform booking pendakian Gunung Gede Pangrango.
+                    </p>
+                    <div class="flex space-x-3 text-gray-300 text-sm pt-1">
+                        <a href="#" class="hover:text-[#0d9488] transition" aria-label="Facebook" target="_blank" rel="noopener"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="hover:text-[#0d9488] transition" aria-label="Instagram" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="hover:text-[#0d9488] transition" aria-label="YouTube" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" class="hover:text-[#0d9488] transition" aria-label="TikTok" target="_blank" rel="noopener"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <!-- Navigasi Column -->
+                <div>
+                    <h4 class="text-sm font-bold font-outfit text-[#0d9488] uppercase tracking-wider mb-4">Navigasi</h4>
+                    <ul class="space-y-2.5 text-xs text-gray-300">
+                        <li><a href="http://localhost:8000" class="hover:text-white transition">Beranda</a></li>
+                        <li><a href="http://localhost:8000/basecamps" class="hover:text-white transition">Basecamp</a></li>
+                        <li><a href="http://localhost:8000/trails" class="hover:text-white transition">Jalur Pendakian</a></li>
+                        <li><a href="http://localhost:8000/testimonials" class="hover:text-white transition">Testimoni</a></li>
+                    </ul>
+                </div>
+
+                <!-- Basecamp Column -->
+                                <div>
+                    <h4 class="text-sm font-bold font-outfit text-[#0d9488] uppercase tracking-wider mb-4">Basecamp</h4>
+                    <ul class="space-y-2.5 text-xs text-gray-300">
+                                                <li><a href="http://localhost:8000/basecamps?trail=1" class="hover:text-white transition">Basecamp Cibodas</a></li>
+                                                <li><a href="http://localhost:8000/basecamps?trail=2" class="hover:text-white transition">Basecamp Gunung Putri</a></li>
+                                                <li><a href="http://localhost:8000/basecamps?trail=3" class="hover:text-white transition">Basecamp Selabintana</a></li>
+                                            </ul>
+                </div>
+
+                <!-- Bantuan Column -->
+                <div>
+                    <h4 class="text-sm font-bold font-outfit text-[#0d9488] uppercase tracking-wider mb-4">Info</h4>
+                    <ul class="space-y-2.5 text-xs text-gray-300">
+                        <li><a href="http://localhost:8000/regulasi-pendakian" class="hover:text-white transition">Regulasi & Panduan</a></li>
+                        <li><a href="http://localhost:8000/faq" class="hover:text-white transition">FAQ</a></li>
+                        <li><a href="http://localhost:8000/syarat-ketentuan" class="hover:text-white transition">Syarat & Ketentuan</a></li>
+                        <li><a href="http://localhost:8000/kebijakan-privasi" class="hover:text-white transition">Kebijakan Privasi</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom footer bar -->
+            <div class="flex justify-center items-center text-xs text-gray-400 pt-2">
+                <p>&copy; 2026 Gede Booking. Hak Cipta Dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script>
+    function previewImage(input, previewId) {
+        var preview = document.getElementById(previewId);
+        if (!preview) return;
+        if (input.files && input.files[0]) {
+            var reader = new FileReader();
+            reader.onload = function(e) {
+                preview.src = e.target.result;
+                preview.classList.remove('hidden');
+            };
+            reader.readAsDataURL(input.files[0]);
+        } else {
+            preview.src = '';
+            preview.classList.add('hidden');
+        }
+    }
+    function previewMultipleImages(input, containerId) {
+        var container = document.getElementById(containerId);
+        if (!container) return;
+        container.innerHTML = '';
+        if (input.files) {
+            for (var i = 0; i < input.files.length; i++) {
+                (function(file) {
+                    var reader = new FileReader();
+                    reader.onload = function(e) {
+                        var wrapper = document.createElement('div');
+                        wrapper.className = 'relative group  overflow-hidden border border-slate-100';
+                        var img = document.createElement('img');
+                        img.src = e.target.result;
+                        img.className = 'w-full h-24 object-cover';
+                        wrapper.appendChild(img);
+                        container.appendChild(wrapper);
+                    };
+                    reader.readAsDataURL(file);
+                })(input.files[i]);
+            }
+        }
+    }
+    </script>
+
+
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        document.querySelectorAll('[data-live-filter]').forEach(function(form) {
+            var target = document.querySelector(form.getAttribute('data-live-filter'));
+            if (!target) return;
+
+            function doFilter(url) {
+                var fetchUrl = url || form.action + '?' + new URLSearchParams(new FormData(form)).toString();
+                fetch(fetchUrl, {
+                    headers: { 'X-Requested-With': 'XMLHttpRequest' }
+                })
+                .then(function(r) { return r.text(); })
+                .then(function(html) {
+                    target.innerHTML = html;
+                    if (!url) {
+                        history.replaceState(null, '', form.action + '?' + new URLSearchParams(new FormData(form)).toString());
+                    }
+                    hookPagination();
+                })
+                .catch(function() { window.location = fetchUrl; });
+            }
+
+            function hookPagination() {
+                target.querySelectorAll('.pagination a, nav a[href*="page="]').forEach(function(a) {
+                    a.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        doFilter(this.href);
+                    });
+                });
+            }
+
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                doFilter();
+            });
+
+            form.querySelectorAll('select').forEach(function(el) {
+                el.addEventListener('change', function() { doFilter(); });
+            });
+
+            hookPagination();
+        });
+    });
+    </script>
+
+    
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+<script>
+    document.querySelectorAll('.toggle-password-btn').forEach(btn => {
+        btn.addEventListener('click', function() {
+            const input = this.closest('.relative').querySelector('.toggle-password');
+            const icon = this.querySelector('i');
+            if (input.type === 'password') {
+                input.type = 'text';
+                icon.classList.remove('fa-regular', 'fa-eye');
+                icon.classList.add('fa-regular', 'fa-eye-slash');
+            } else {
+                input.type = 'password';
+                icon.classList.remove('fa-regular', 'fa-eye-slash');
+                icon.classList.add('fa-regular', 'fa-eye');
+            }
+        });
+    });
+</script>
+
+    <!-- PWA Service Worker Registration -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(reg => console.log('[PWA] Service Worker registered successfully!', reg))
+                    .catch(err => console.error('[PWA] Service Worker registration failed:', err));
+            });
+        }
+
+        // DYNAMIC MOBILE DASHBOARD SIDEBAR INJECTOR
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.innerWidth >= 1024) return;
+
+            // Target the desktop sidebar container column
+            const desktopSidebarCol = document.querySelector('.lg\\:col-span-1');
+            if (!desktopSidebarCol) return;
+
+            // Prevent duplicating if the page already has its own mobileSidebar
+            let mobileSidebar = document.getElementById('mobileSidebar');
+            if (!mobileSidebar) {
+                mobileSidebar = document.createElement('div');
+                mobileSidebar.id = 'mobileSidebar';
+                mobileSidebar.className = 'hidden fixed inset-0 z-[95] lg:hidden';
+
+                const backdrop = document.createElement('div');
+                backdrop.className = 'absolute inset-0 bg-slate-950/40 backdrop-blur-sm';
+                backdrop.onclick = () => mobileSidebar.classList.add('hidden');
+
+                const drawer = document.createElement('div');
+                drawer.className = 'absolute left-0 top-0 bottom-0 w-72 max-w-[85vw] overflow-y-auto bg-white shadow-2xl p-4 flex flex-col';
+
+                // Close Button
+                const closeBtnWrapper = document.createElement('div');
+                closeBtnWrapper.className = 'flex justify-end mb-2';
+                const closeBtn = document.createElement('button');
+                closeBtn.className = 'w-8 h-8 flex items-center justify-center  hover:bg-slate-100 text-slate-500';
+                closeBtn.innerHTML = '<i class="fa-solid fa-xmark text-lg"></i>';
+                closeBtn.onclick = () => mobileSidebar.classList.add('hidden');
+                closeBtnWrapper.appendChild(closeBtn);
+                drawer.appendChild(closeBtnWrapper);
+
+                // Clone Content
+                const clonedSidebar = desktopSidebarCol.cloneNode(true);
+                clonedSidebar.classList.remove('hidden', 'lg:block', 'lg:col-span-1');
+                clonedSidebar.classList.add('block', 'w-full');
+                drawer.appendChild(clonedSidebar);
+
+                mobileSidebar.appendChild(backdrop);
+                mobileSidebar.appendChild(drawer);
+                document.body.appendChild(mobileSidebar);
+            }
+
+        });
+    </script>
+</body>
+</html>
+

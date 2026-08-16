@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="#012D1D" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Shield Frame -->
+  <path d="M 50 14 C 70 14, 82 22, 85 32 C 85 60, 68 80, 50 90 C 32 80, 15 60, 15 32 C 18 22, 30 14, 50 14 Z" stroke-width="6" fill="white"/>
+  <!-- Hiker Silhouette Inside Shield -->
+  <!-- Head -->
+  <circle cx="53" cy="32" r="5" fill="#012D1D" stroke="none"/>
+  <!-- Backpack & Body -->
+  <path d="M 47 40 L 41 40 L 41 54 L 46 54 Z" fill="#012D1D" stroke="none"/>
+  <path d="M 47 38 L 56 42 L 53 58 L 47 58 Z" fill="#012D1D" stroke="none"/>
+  <!-- Legs walking -->
+  <path d="M 48 58 L 42 74" stroke="#012D1D" stroke-width="5"/>
+  <path d="M 52 58 L 60 74" stroke="#012D1D" stroke-width="5"/>
+  <!-- Trekking Pole -->
+  <line x1="61" y1="44" x2="63" y2="76" stroke="#012D1D" stroke-width="4"/>
+  <!-- Pine Trees at base -->
+  <path d="M 23 76 L 31 58 L 27 58 L 33 46 L 39 58 L 35 58 L 43 76 Z" fill="#012D1D" stroke="none"/>
+  <path d="M 57 76 L 65 58 L 61 58 L 67 46 L 73 58 L 69 58 L 77 76 Z" fill="#012D1D" stroke="none"/>
+</svg>

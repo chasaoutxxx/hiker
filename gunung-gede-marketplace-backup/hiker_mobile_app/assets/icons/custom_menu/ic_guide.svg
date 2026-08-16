@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="#012D1D" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Book Cover & Spines -->
+  <path d="M 12 24 C 30 20, 44 26, 50 30 C 56 26, 70 20, 88 24 L 88 78 C 70 74, 56 80, 50 84 C 44 80, 30 74, 12 78 Z" stroke-width="6" fill="white"/>
+  <line x1="50" y1="30" x2="50" y2="84" stroke-width="5"/>
+  <!-- Left Page: Mountain Artwork -->
+  <path d="M 18 68 L 30 46 L 38 56 L 45 44 L 46 70 Z" fill="#012D1D" stroke="none"/>
+  <!-- Right Page: Text Lines -->
+  <line x1="57" y1="38" x2="80" y2="38" stroke-width="5"/>
+  <line x1="57" y1="48" x2="80" y2="48" stroke-width="5"/>
+  <line x1="57" y1="58" x2="80" y2="58" stroke-width="5"/>
+  <line x1="57" y1="68" x2="72" y2="68" stroke-width="5"/>
+  <!-- Bookmark Ribbon -->
+  <path d="M 64 76 L 72 74 L 72 90 L 68 86 L 64 90 Z" fill="#012D1D" stroke="none"/>
+</svg>

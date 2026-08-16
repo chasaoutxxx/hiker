@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="100%" height="100%">
+  <defs>
+    <linearGradient id="greenGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#012D1D" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#000000" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <!-- Container -->
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#greenGradient)" stroke="#0D9488" stroke-width="1.2" filter="url(#shadow)"/>
+  <rect x="4.5" y="4.5" width="55" height="55" rx="14.5" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+  <!-- Icon Graphic -->
+  <g fill="#ffffff" fill-rule="evenodd" stroke="#ffffff" stroke-width="0.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 41.44 30.11 L 40.19 35.15 L 37.67 33.89 L 41.44 35.15 L 43.96 33.89 L 45.22 30.11 L 47.74 30.11 Z" />
+    <path d="M 23.81 30.11 L 23.81 35.15 L 30.11 35.15 L 31.37 30.11 L 33.89 30.11 L 27.59 30.11 L 23.81 33.89 Z" />
+    <path d="M 15.00 28.85 L 16.26 35.15 L 20.04 33.89 L 18.78 31.37 L 18.78 35.15 L 15.00 33.89 L 16.26 27.59 L 20.04 27.59 Z" />
+  </g>
+</svg>

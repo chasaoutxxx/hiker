@@ -1,0 +1,14 @@
+{
+    "require": {
+        "spatie/laravel-permission": "6.12",
+        "spatie/laravel-activitylog": "4.8",
+        "laravel/sanctum": "^4.3",
+        "laravel/breeze": "^2.4",
+        "darkaonline/l5-swagger": "^2.1",
+        "simplesoftwareio/simple-qrcode": "^4.2",
+        "intervention/image": "3.11",
+        "barryvdh/laravel-dompdf": "^3.1",
+        "maatwebsite/excel": "3.1.60",
+        "spatie/laravel-medialibrary": "11.23.1"
+    }
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="100%" height="100%">
+  <!-- Circular Background -->
+  <circle cx="40" cy="40" r="39" fill="#CCFBF1" />
+  <!-- Female Hiker silhouette -->
+  <!-- Head with hair/ponytail or sun hat -->
+  <circle cx="40" cy="26" r="8" fill="#012D1D" />
+  <!-- Ponytail/Hair -->
+  <path d="M34 26c-3 0-5 2-5 5s2 4 4 4 2-3 2-6z" fill="#0D9488" />
+  <!-- Sun hat brim -->
+  <path d="M28 24c4-4 20-4 24 0" stroke="#0D9488" stroke-width="2.5" stroke-linecap="round" fill="none" />
+  <!-- Neck and shoulders -->
+  <path d="M22 62c0-8 6-18 18-18s18 10 18 18H22z" fill="#012D1D" />
+  <!-- Backpack shoulder straps -->
+  <path d="M33 44v18M47 44v18" stroke="#0D9488" stroke-width="3" stroke-linecap="round" />
+</svg>

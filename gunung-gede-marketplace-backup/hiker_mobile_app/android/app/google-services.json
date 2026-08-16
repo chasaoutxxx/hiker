@@ -1,0 +1,72 @@
+{
+  "project_info": {
+    "project_number": "892022027860",
+    "project_id": "gedepangrango",
+    "storage_bucket": "gedepangrango.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:892022027860:android:20a3a37de80e0673bb1fc1",
+        "android_client_info": {
+          "package_name": "cafeania.hiker.com"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "892022027860-0a09cndms5hureha2utihtu7mq6uhlo7.apps.googleusercontent.com",
+          "client_type": 1
+        },
+        {
+          "client_id": "892022027860-sshkkd8mpdmgb8b92vd1vifthkur50h1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCO2eR4c-1nxhK-2TuYaWLirVaN1WqdvcM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "892022027860-sshkkd8mpdmgb8b92vd1vifthkur50h1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:892022027860:android:96625edf15c0a25bbb1fc1",
+        "android_client_info": {
+          "package_name": "cafeania.pendakian.com"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "892022027860-sshkkd8mpdmgb8b92vd1vifthkur50h1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCO2eR4c-1nxhK-2TuYaWLirVaN1WqdvcM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "892022027860-sshkkd8mpdmgb8b92vd1vifthkur50h1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

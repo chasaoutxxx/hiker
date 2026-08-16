@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="100%" height="100%">
+  <defs>
+    <linearGradient id="greenGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#012D1D" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#000000" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <!-- Container -->
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#greenGradient)" stroke="#0D9488" stroke-width="1.2" filter="url(#shadow)"/>
+  <rect x="4.5" y="4.5" width="55" height="55" rx="14.5" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+  <!-- Icon Graphic -->
+  <g fill="#ffffff" fill-rule="evenodd" stroke="#ffffff" stroke-width="0.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 34.02 46.12 L 34.59 47.27 L 34.02 48.42 L 35.17 48.42 L 35.17 46.12 Z" />
+    <path d="M 30.56 45.54 L 29.41 46.69 L 27.68 46.12 L 27.10 48.42 L 25.95 47.85 L 31.14 48.42 Z" />
+    <path d="M 38.63 44.97 L 36.90 47.85 L 36.90 45.54 L 36.90 48.42 L 41.51 48.42 L 40.93 46.12 L 39.78 44.97 Z" />
+    <path d="M 21.92 45.54 L 23.07 46.69 L 23.64 46.69 L 23.64 48.42 L 21.92 47.85 L 23.64 46.69 L 23.07 46.69 Z" />
+    <path d="M 21.92 30.56 L 21.92 34.59 L 25.95 34.59 L 25.95 29.98 Z" />
+    <path d="M 29.41 26.53 L 29.41 34.59 L 33.44 34.59 L 33.44 26.53 Z" />
+    <path d="M 36.90 21.92 L 36.90 34.59 L 40.93 34.59 L 40.36 30.56 L 40.36 21.92 Z" />
+    <path d="M 27.68 19.61 L 27.68 20.76 L 25.95 23.07 L 24.22 24.80 L 23.07 25.37 L 24.22 25.37 L 27.68 21.34 L 29.98 21.34 L 31.14 23.07 L 32.29 23.07 L 31.71 21.92 L 30.56 21.92 L 28.83 19.61 Z" />
+    <path d="M 36.90 15.00 L 36.90 17.31 L 38.05 16.73 L 39.78 17.31 L 39.78 15.00 Z" />
+  </g>
+</svg>
