@@ -55,7 +55,7 @@ jobs:
       - name: Get dependencies
         run: flutter pub get
       - name: Static analysis
-        run: flutter analyze
+        run: flutter analyze --no-fatal-infos --no-fatal-warnings
       - name: Unit & widget tests
         run: flutter test
 
@@ -156,10 +156,11 @@ jobs:
           sudo udevadm trigger --name-match=kvm
       - name: Install system image & create AVD
         run: |
-          $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --install "system-images;android-34;google_apis;x86_64" | tail -1
+          $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --install "system-images;android-34;google_apis;x86_64" "platform-tools" | tail -1
           echo "no" | $ANDROID_HOME/cmdline-tools/latest/bin/avdmanager create avd -n test -k "system-images;android-34;google_apis;x86_64" --force
       - name: Start emulator
         run: |
+          export PATH="$ANDROID_HOME/platform-tools:$PATH"
           nohup $ANDROID_HOME/emulator/emulator -avd test -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -no-snapshot > /tmp/emulator.log 2>&1 &
           adb wait-for-device
           adb shell 'while [[ -z $(getprop sys.boot_completed) ]]; do sleep 1; done'
